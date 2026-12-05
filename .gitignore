@@ -1,0 +1,31 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (o exemplo continua no Git)
+.env
+.env.*
+!.env.example
+
+# Saída de build
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cobertura dos testes
+coverage/
+
+# Caches de ferramentas
+.eslintcache
+*.tsbuildinfo
+
+# Sistema operacional e editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Anotações pessoais
+docs/
