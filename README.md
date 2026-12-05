@@ -67,12 +67,16 @@ npm run dev
 
 > Esta seção será atualizada quando a API e o banco entrarem.
 
-## Roadmap
+## 5. Bloco "Roadmap" inteiro (substitua)
 
 Cada item é marcado quando o PR correspondente é concluído.
 
-**Protótipo (reconstruído em ordem)**
-- [ ] Estrutura do projeto (Vite, React, Tailwind)
+**Fundação**
+- [x] Servidor Express com nodemon
+- [ ] Banco PostgreSQL e script de migrações
+- [ ] Cliente React com Vite e Tailwind
+
+**Features**
 - [ ] Lançamentos básicos (Recebimento, Conta, Compra)
 - [ ] Limite diário
 - [ ] Desconto por recebimento, com aviso de saldo
@@ -85,12 +89,7 @@ Cada item é marcado quando o PR correspondente é concluído.
 - [ ] Limite diário por período
 - [ ] Quadros separados de recebimentos e de contas e compras
 - [ ] Tela "Por tipo" com resumo por recebimento
-- [ ] Refatorar o formulário de lançamento em componentes menores
-
-**Persistência**
-- [ ] API Express e schema PostgreSQL
-- [ ] Front-end consumindo a API
-- [ ] Importar o backup do protótipo para o banco
+- [ ] README final com capturas de tela
 
 **Estudo**
 - [ ] Migrar para TypeScript
